@@ -1,0 +1,7 @@
+# Ignore everything by default
+*
+
+# Allow only project files
+!jarvis-1/
+!jarvis.py
+!.gitignore
